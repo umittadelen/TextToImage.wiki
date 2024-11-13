@@ -16,7 +16,6 @@ For setup instructions, see the **Installation Guide**.
 ### Prerequisites
 - **A good GPU** (it will run slowly if you don't have)
 - **CUDA**
-- **Git**
 - **VS Code** (recommended editor)
 
 ### Steps
@@ -30,7 +29,7 @@ open the app.py and change the address at this line to your local IP
 ```bash
 app.run(host='192.168.0.4', port=8080, debug=False)
 ```
-3. **Install Dependencies**:
+3. **Install Dependencies**: (if the code don't automatically installs the libs)
 ```bash
 pip install -r requirements.txt
 ```
