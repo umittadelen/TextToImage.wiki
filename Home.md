@@ -1,5 +1,3 @@
-# Home
-
 ## TextToImage
 **TextToImage** is a free, open-source text-to-image generation tool designed for ease of use, allowing anyone to run advanced models on their computer with customizable parameters and live tracking.
 
@@ -22,15 +20,15 @@ For setup instructions, see the **Installation Guide**.
 - **VS Code** (recommended editor)
 
 ### Steps
-1. **Change the IP**:
-open the app.py and change the address at this line to your local IP
-```bash
-app.run(host='192.168.0.4', port=8080, debug=False)
-```
-2. **Clone the Repository**:
+1. **Clone the Repository**:
 ```bash
 git clone https://github.com/umittadelen/TextToImage.git
 cd TextToImage
+```
+2. **Change the IP**:
+open the app.py and change the address at this line to your local IP
+```bash
+app.run(host='192.168.0.4', port=8080, debug=False)
 ```
 3. **Install Dependencies**:
 ```bash
