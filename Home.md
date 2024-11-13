@@ -1,8 +1,8 @@
 ## TextToImage
-**TextToImage** is a free, open-source text-to-image generation tool designed for ease of use, allowing anyone to run advanced models on their computer with customizable parameters and live tracking.
+**TextToImage** is a free, open-source text-to-image generation tool designed for ease of use, allowing anyone to run advanced models on their computer with customizable parameters and progress tracking.
 
 ### Features
-- **Live Progress Tracking**
+- **Progress Tracking**
 - **Nudity Detection** (via **NudeDetector**) (not good enough)
 - **Seed Control** for reproducibility
 - **Adjustable CFG** (Classifier-Free Guidance) for creative flexibility
